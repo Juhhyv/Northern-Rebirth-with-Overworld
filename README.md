@@ -1,5 +1,5 @@
 # Northern-Rebirth-with-Overworld
-Wesnoth campaing Norther Rebirth with Overwordl development. 
+Wesnoth UMC campaing Norther Rebirth with Overwordl development. 
 
 People of Dwarven doors has been enslaved for generations. But while orcs fight each other slaves give change to rebel. Help Talin to escape slavery and defeat both darkness hiding under Heart Mountains and Bloody Sword tribe
 Remade and most of characters are removed.
@@ -11,5 +11,4 @@ Bloody sword attack against Al'tar which allow slaves (including Talin and Zlex)
 
 The allies in last fight, possible recruits and companions depen what scenarios player has played.
 
-Aim is to make this campaign mainline candidate in 1.21 development cycle. 
 
